@@ -1,0 +1,47 @@
+<!-- ############################################################################# -->
+<!--                                  Header                                         -->
+<!-- ############################################################################# -->
+
+<table align="center"><tr><td align="center" width="9999">
+<img src="https://i.ibb.co/X2tyQ1f/Captura-de-Tela-2021-10-18-a-s-23-30-20.png" align="center" width="200" alt="Project icon">
+
+
+# Barmaid: ludic discord waitress bot.
+*Guides and docs*
+
+</td></tr>
+
+</table>
+
+<!-- ############################################################################# -->
+<!--                                  Index                                        -->
+<!-- ############################################################################# -->
+
+# Index
+
+- **Project and System**:
+    + [Goals]() `to do`
+    + [System architecture]() `to do`
+    + [Data models]() `to do`
+    + [Techs](https://github.com/brunolcarli/Barmaid/network/dependencies)
+    + [Commands reference]() `to do`
+- **Tutorials**:
+    + [Noob guide: Usage]() `to do`
+
+- [Contribute]() `to do`
+- [References]() `to do`
+
+
+
+<!-- ############################################################################# -->
+<!--                                  Footer                                       -->
+<!-- ############################################################################# -->
+
+<table align="center"><tr><td align="center" width="9999">
+
+*2021 - Barmaid project*
+
+
+</td></tr>
+
+</table>
