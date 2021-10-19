@@ -29,7 +29,7 @@
     + [Noob guide: Usage]() `to do`
 
 - [Contribute]() `to do`
-- [References]() `to do`
+- [References](https://github.com/brunolcarli/Barmaid/wiki/References)
 
 
 
@@ -41,6 +41,7 @@
 
 *2021 - Barmaid project*
 
+This is a nonprofit project.
 
 </td></tr>
 
