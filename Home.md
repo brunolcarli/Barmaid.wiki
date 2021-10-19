@@ -20,7 +20,7 @@
 # Index
 
 - **Project and System**:
-    + [Goals]() `to do`
+    + [Goals](https://github.com/brunolcarli/Barmaid/wiki/Goals)
     + [System architecture]() `to do`
     + [Data models]() `to do`
     + [Techs](https://github.com/brunolcarli/Barmaid/network/dependencies)
