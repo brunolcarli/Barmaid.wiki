@@ -22,7 +22,7 @@
 - **Project and System**:
     + [Goals](https://github.com/brunolcarli/Barmaid/wiki/Goals)
     + [System architecture](https://github.com/brunolcarli/Barmaid/wiki/System-architecture)
-    + [Data models]() `to do`
+    + [Data models](https://github.com/brunolcarli/Barmaid/wiki/Data-models)
     + [Techs](https://github.com/brunolcarli/Barmaid/network/dependencies)
     + [Commands reference]() `to do`
 - **Tutorials**:
