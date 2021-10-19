@@ -21,7 +21,7 @@
 
 - **Project and System**:
     + [Goals](https://github.com/brunolcarli/Barmaid/wiki/Goals)
-    + [System architecture]() `to do`
+    + [System architecture](https://github.com/brunolcarli/Barmaid/wiki/System-architecture)
     + [Data models]() `to do`
     + [Techs](https://github.com/brunolcarli/Barmaid/network/dependencies)
     + [Commands reference]() `to do`
